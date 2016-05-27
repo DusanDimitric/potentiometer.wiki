@@ -59,12 +59,12 @@ ____
 
 = Widget events
 ____
-.*potValueChanged*
+.*'potValueChanged'*
 Whenever the pot's value is changed it will emit this event.
 ____
 
 ____
-.*potDoubleClick*
+.*'potDoubleClick'*
 This event is emitted if the user double-clicks a pot widget (the double-click must be performed precisely on the knob, not outside of it or near it).
 ____
 
